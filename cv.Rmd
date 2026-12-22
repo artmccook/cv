@@ -1,0 +1,72 @@
+---
+pagetitle: "CV"
+output:
+  html_document:
+    css: cv.css
+    theme: null
+    highlight: null
+    self_contained: true
+---
+
+<header>
+<h1 class="name">Ramón <span>Torres McCook</span></h1>
+<p class="position">Biomedical Data Analyst</p>
+<p class="specialties">Data Quality, Statistical Analysis &amp; Reproducible Workflows | Python &amp; R</p>
+<p class="contact">Buenos Aires, Argentina | artmccook@gmail.com | linkedin.com/in/artmccook</p>
+</header>
+
+# Summary
+
+Biomedical data analyst who turns complex, multi-source datasets into clear, reproducible results that people can act on. Built Python and R pipelines for data processing, statistical analysis, and visualization that [*cut a 140-compound library to 6 high-priority candidates*](https://www.frontiersin.org/journals/bioinformatics/articles/10.3389/fbinf.2026.1961730/full) (~96% fewer to test experimentally). Wet-lab background that shows where data comes from and where quality problems start. Teaches statistics and data mining to graduate students and mentored 3 diploma theses on statistical analysis and data presentation.
+
+# Skills
+
+**Data Analysis & Statistics:** Statistical analysis, differential analysis, pathway enrichment, data processing, data visualization
+
+**Programming & Tools:** Python, R, UNIX, SQL, SPSS, GraphPad Prism, Cytoscape
+
+**Omics & Domain:** Bulk RNA-seq, proteomics data analysis, network analysis, molecular docking and dynamics
+
+**Experimental:** Cell culture, PCR, Western blot, enzyme assays, protein quantification
+
+# Professional Experience
+
+**Teaching Associate, Data Mining (Master's Program)**\
+University of Buenos Aires, Buenos Aires, Argentina | 03/2025 – present
+
+- Train graduate students in practical data analysis, statistical reasoning, and applied Python workflows.
+
+**Biomedical Data Analyst (Ph.D. Candidate, CONICET Fellow)**\
+Maimónides University (CEBBAD), Buenos Aires, Argentina | 03/2023 – present
+
+- Designed and built Python/R pipelines to process, analyze, and integrate RNA-seq, proteomics, and structural datasets, reducing a 140-compound library to 6 prioritized candidates (~96% fewer to test experimentally).
+- Developed reusable workflows for target identification in neuropsychiatric disease research.
+- Tools: Python, R, Pandas, Cytoscape
+
+**Instructor, Chemistry and Pharmacochemistry**\
+Maimónides University, Faculty of Health Sciences, Buenos Aires, Argentina | 01/2025 – present
+
+- Train 50 undergraduates per year in chemistry, biological chemistry, and pharmacochemistry through lectures and lab supervision; prepare assessments.
+
+**Associate Scientist, Neurochemistry (Assay Development)**\
+Cuban Neuroscience Center, Havana, Cuba | 03/2021 – 03/2023
+
+- Optimized cholinesterase activity assays for blood and in vitro samples, improving the reliability of the data used to evaluate candidate compounds.
+- Mentored 3 diploma students on statistical analysis and data presentation.
+
+**Specialist, Sericulture Production and Quality (Agroindustry)**\
+ECTI Sierra Maestra (Science, Technology and Innovation Entity), Havana, Cuba | 09/2019 – 03/2021
+
+- Produced silkworm (*Bombyx mori*) cocoons and optimized their quality for use in biomedical tissue-regeneration scaffolds and in cosmetic products (soaps, shampoos, and creams).
+- Optimized rearing conditions to improve the quality of cocoons and silk fibroin for biomedical applications.
+
+# Education
+
+**Ph.D. in Biological Sciences**, University of Buenos Aires | expected 2028
+
+**B.S. in Biology**, University of Havana | 2019 | Graduated with Honors
+
+# Languages
+
+English: C2 (EF SET 77/100) | Spanish: Native
+

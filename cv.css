@@ -1,0 +1,72 @@
+/* Un solo color: negro. Si algún día quieres un gris suave, cambia aquí */
+:root {
+  --text: #000000;
+}
+
+@page {
+  size: A4;
+  margin: 1.5cm 1.7cm;
+}
+
+/* UNA sola fuente para todo el documento */
+body {
+  font-family: "Source Sans 3", "Source Sans Pro", "Lato", Arial, sans-serif;
+  font-size: 10pt;
+  line-height: 1.35;
+  color: var(--text);
+  text-align: left;
+  margin: 0;
+}
+
+@media screen {
+  body { max-width: 18cm; margin: 1.5cm auto; }
+}
+
+/* Encabezado */
+h1.name {
+  font-size: 28pt;
+  font-weight: 300;      /* nombre en letra fina */
+  margin: 0;
+  line-height: 1.1;
+}
+h1.name span {
+  font-weight: 700;      /* apellido en negrita */
+}
+.position {
+  font-size: 20pt;
+  font-weight: 300;      /* antes se distinguía por el rojo, ahora por el peso */
+  margin: 4pt 0 2pt;
+}
+.contact {
+  margin: 0 0 14pt;
+}
+
+/* Enlaces: negros, pero subrayados para que se note que son enlaces */
+a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+/* Títulos de sección */
+h1:not(.name) {
+  display: flex;            /* pone el texto y la línea en la misma fila */
+  align-items: center;      /* los centra verticalmente entre sí */
+  gap: 10pt;                /* espacio entre el texto y la línea */
+  font-size: 13pt;
+  font-weight: 700;
+  margin: 14pt 0 6pt;       /* arriba, lados, abajo */
+  break-after: avoid;       /* evita que un título quede solo al final de una página */
+}
+
+/* La línea que se extiende a la derecha del título */
+h1:not(.name)::after {
+  content: "";              /* un elemento vacío, no añade texto */
+  flex: 1;                  /* ocupa todo el espacio que sobra */
+  border-top: 1px solid #000;
+}
+
+/* Párrafos normales */
+p {
+  margin: 0 0 6pt;
+  text-align: justify;
+}
