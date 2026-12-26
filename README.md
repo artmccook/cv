@@ -7,8 +7,6 @@ problems: mixed fonts I couldn't control and text alignment I couldn't fix.
 So I rebuilt it with plain Markdown for the content and one CSS file for the
 look, and I export it to PDF. It's also my first project using Git and GitHub.
 
-![Preview](preview.png)
-
 ## What's here
 
 - `cv_data.Rmd`: the data analyst version, the first one I finished
